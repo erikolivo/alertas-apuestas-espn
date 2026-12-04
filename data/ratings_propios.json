@@ -3796,13 +3796,13 @@
       "nombre": "Tottenham Hotspur",
       "pais": "England",
       "liga": "Premier League",
-      "rating": 1733.79,
-      "rd": 183.41,
-      "vol": 0.059996,
-      "partidos_jugados": 4,
+      "rating": 1689.05,
+      "rd": 171.81,
+      "vol": 0.059995,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-11-30"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-04"
     },
     "espn:93": {
       "nombre": "Athletic Club",
@@ -4564,13 +4564,13 @@
       "nombre": "Fulham",
       "pais": "England",
       "liga": "Premier League",
-      "rating": 1467.28,
-      "rd": 162.67,
-      "vol": 0.059998,
-      "partidos_jugados": 8,
+      "rating": 1501.86,
+      "rd": 154.78,
+      "vol": 0.059997,
+      "partidos_jugados": 9,
       "partidos_bootstrap": 0,
-      "partidos_reales": 8,
-      "ultima_actualizacion": "2026-11-30"
+      "partidos_reales": 9,
+      "ultima_actualizacion": "2026-12-04"
     },
     "espn:363": {
       "nombre": "Chelsea",

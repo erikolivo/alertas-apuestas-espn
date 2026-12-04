@@ -32,8 +32,8 @@
       "home_id": "367",
       "away_id": "370",
       "kickoff_utc": "2026-12-03T20:00Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "1-1",
+      "acierto": false,
       "historial_snapshots": [
         {
           "minuto": "4'",
@@ -1470,17 +1470,20 @@
         {
           "tipo": "posible_empate",
           "minuto": "39'",
-          "texto": "🟠 Posible empate -- el favorito domina (74%)."
+          "texto": "🟠 Posible empate -- el favorito domina (74%).",
+          "acierto": false
         },
         {
           "tipo": "posible_victoria_favorito",
           "minuto": "71'",
-          "texto": "🟢 Posible victoria del favorito -- domina claramente (78%)."
+          "texto": "🟢 Posible victoria del favorito -- domina claramente (78%).",
+          "acierto": false
         },
         {
           "tipo": "gol_de_cierre",
           "minuto": "76'",
-          "texto": "⏰ Posible gol de cierre -- dominancia acumulada alta (78%) en el tramo final."
+          "texto": "⏰ Posible gol de cierre -- dominancia acumulada alta (78%) en el tramo final.",
+          "acierto": false
         }
       ],
       "diferencia_maxima_alcanzada": 0
