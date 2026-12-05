@@ -1132,13 +1132,13 @@
       "nombre": "Telstar",
       "pais": "Netherlands",
       "liga": "Eredivisie",
-      "rating": 1280.17,
-      "rd": 142.11,
-      "vol": 0.059997,
-      "partidos_jugados": 11,
+      "rating": 1291.29,
+      "rd": 135.19,
+      "vol": 0.059995,
+      "partidos_jugados": 12,
       "partidos_bootstrap": 0,
-      "partidos_reales": 11,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 12,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:151": {
       "nombre": "Sparta Rotterdam",
@@ -1156,13 +1156,13 @@
       "nombre": "Sporting CP",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1618.02,
-      "rd": 151.48,
-      "vol": 0.059998,
-      "partidos_jugados": 10,
+      "rating": 1638.42,
+      "rd": 146.26,
+      "vol": 0.059997,
+      "partidos_jugados": 11,
       "partidos_bootstrap": 0,
-      "partidos_reales": 10,
-      "ultima_actualizacion": "2026-11-30"
+      "partidos_reales": 11,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:5309": {
       "nombre": "Vitória de Guimaraes",
@@ -1204,13 +1204,13 @@
       "nombre": "Galatasaray",
       "pais": "Turkey",
       "liga": "Super Lig",
-      "rating": 1880.11,
-      "rd": 137.76,
-      "vol": 0.059988,
-      "partidos_jugados": 14,
+      "rating": 1898.02,
+      "rd": 133.76,
+      "vol": 0.059987,
+      "partidos_jugados": 15,
       "partidos_bootstrap": 0,
-      "partidos_reales": 14,
-      "ultima_actualizacion": "2026-12-01"
+      "partidos_reales": 15,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:132334": {
       "nombre": "Çorum FK",
@@ -1924,13 +1924,13 @@
       "nombre": "Caykur Rizespor",
       "pais": "Turkey",
       "liga": "Super Lig",
-      "rating": 1602.02,
-      "rd": 251.5,
-      "vol": 0.059999,
-      "partidos_jugados": 2,
+      "rating": 1552.64,
+      "rd": 223.5,
+      "vol": 0.059998,
+      "partidos_jugados": 3,
       "partidos_bootstrap": 0,
-      "partidos_reales": 2,
-      "ultima_actualizacion": "2026-11-28"
+      "partidos_reales": 3,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:20070": {
       "nombre": "Gaziantep FK",
@@ -2608,13 +2608,13 @@
       "nombre": "FC Groningen",
       "pais": "Netherlands",
       "liga": "Eredivisie",
-      "rating": 1386.82,
-      "rd": 204.3,
-      "vol": 0.059999,
-      "partidos_jugados": 3,
+      "rating": 1363.18,
+      "rd": 181.76,
+      "vol": 0.059997,
+      "partidos_jugados": 4,
       "partidos_bootstrap": 0,
-      "partidos_reales": 3,
-      "ultima_actualizacion": "2026-11-28"
+      "partidos_reales": 4,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:152": {
       "nombre": "FC Twente",
@@ -2764,13 +2764,13 @@
       "nombre": "Maritimo",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1326.13,
-      "rd": 252.62,
-      "vol": 0.059998,
-      "partidos_jugados": 2,
+      "rating": 1278.46,
+      "rd": 225.76,
+      "vol": 0.059997,
+      "partidos_jugados": 3,
       "partidos_bootstrap": 0,
-      "partidos_reales": 2,
-      "ultima_actualizacion": "2026-10-11"
+      "partidos_reales": 3,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:13450": {
       "nombre": "Waasland-Beveren",
@@ -4024,13 +4024,13 @@
       "nombre": "Toulouse",
       "pais": "France",
       "liga": "Ligue 1",
-      "rating": 1746.21,
-      "rd": 211.6,
-      "vol": 0.06,
-      "partidos_jugados": 3,
+      "rating": 1704.96,
+      "rd": 193.06,
+      "vol": 0.059999,
+      "partidos_jugados": 4,
       "partidos_bootstrap": 0,
-      "partidos_reales": 3,
-      "ultima_actualizacion": "2026-11-30"
+      "partidos_reales": 4,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:167": {
       "nombre": "Lyon",
@@ -4456,13 +4456,13 @@
       "nombre": "Paris Saint-Germain",
       "pais": "France",
       "liga": "Ligue 1",
-      "rating": 1997.7,
-      "rd": 147.0,
-      "vol": 0.059998,
-      "partidos_jugados": 13,
+      "rating": 2019.75,
+      "rd": 141.27,
+      "vol": 0.059997,
+      "partidos_jugados": 14,
       "partidos_bootstrap": 0,
-      "partidos_reales": 13,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 14,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:1010": {
       "nombre": "OFI Crete",
@@ -4600,13 +4600,13 @@
       "nombre": "Bologna",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1578.03,
-      "rd": 240.64,
-      "vol": 0.059998,
-      "partidos_jugados": 2,
+      "rating": 1754.76,
+      "rd": 213.39,
+      "vol": 0.06,
+      "partidos_jugados": 3,
       "partidos_bootstrap": 0,
-      "partidos_reales": 2,
-      "ultima_actualizacion": "2026-11-28"
+      "partidos_reales": 3,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:112": {
       "nombre": "Lazio",
@@ -4624,13 +4624,13 @@
       "nombre": "AS Roma",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1805.46,
-      "rd": 165.16,
-      "vol": 0.059991,
-      "partidos_jugados": 9,
+      "rating": 1722.1,
+      "rd": 157.03,
+      "vol": 0.059993,
+      "partidos_jugados": 10,
       "partidos_bootstrap": 0,
-      "partidos_reales": 9,
-      "ultima_actualizacion": "2026-11-30"
+      "partidos_reales": 10,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:109": {
       "nombre": "Fiorentina",
@@ -4648,13 +4648,13 @@
       "nombre": "Bayern Munich",
       "pais": "Germany",
       "liga": "Bundesliga",
-      "rating": 1640.99,
-      "rd": 126.69,
-      "vol": 0.059994,
-      "partidos_jugados": 14,
+      "rating": 1658.28,
+      "rd": 122.96,
+      "vol": 0.059993,
+      "partidos_jugados": 15,
       "partidos_bootstrap": 0,
-      "partidos_reales": 14,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 15,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:134": {
       "nombre": "VfB Stuttgart",
@@ -4732,13 +4732,13 @@
       "nombre": "SC Paderborn 07",
       "pais": "Germany",
       "liga": "Bundesliga",
-      "rating": 1398.38,
-      "rd": 199.47,
-      "vol": 0.059997,
-      "partidos_jugados": 4,
+      "rating": 1359.97,
+      "rd": 182.95,
+      "vol": 0.059996,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-11-22"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-05"
     },
     "espn:11420": {
       "nombre": "RB Leipzig",
