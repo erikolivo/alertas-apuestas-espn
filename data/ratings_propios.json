@@ -1516,13 +1516,13 @@
       "nombre": "Sevilla",
       "pais": "Spain",
       "liga": "La Liga",
-      "rating": 1586.34,
-      "rd": 172.91,
-      "vol": 0.059998,
-      "partidos_jugados": 5,
+      "rating": 1605.48,
+      "rd": 165.62,
+      "vol": 0.059997,
+      "partidos_jugados": 6,
       "partidos_bootstrap": 0,
-      "partidos_reales": 5,
-      "ultima_actualizacion": "2026-11-30"
+      "partidos_reales": 6,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:101": {
       "nombre": "Rayo Vallecano",
@@ -1564,13 +1564,13 @@
       "nombre": "Cádiz",
       "pais": "Spain",
       "liga": "La Liga 2",
-      "rating": 1500.0,
-      "rd": 350.0,
+      "rating": 1257.67,
+      "rd": 273.18,
       "vol": 0.06,
-      "partidos_jugados": 0,
+      "partidos_jugados": 1,
       "partidos_bootstrap": 0,
-      "partidos_reales": 0,
-      "ultima_actualizacion": null
+      "partidos_reales": 1,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:131858": {
       "nombre": "RC Celta Fortuna",
@@ -1732,13 +1732,13 @@
       "nombre": "Alverca",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1647.55,
-      "rd": 203.17,
-      "vol": 0.060002,
-      "partidos_jugados": 4,
+      "rating": 1677.86,
+      "rd": 190.21,
+      "vol": 0.060001,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:21610": {
       "nombre": "Estrela",
@@ -2524,13 +2524,13 @@
       "nombre": "Burgos",
       "pais": "Spain",
       "liga": "La Liga 2",
-      "rating": 1356.34,
-      "rd": 199.7,
-      "vol": 0.059999,
-      "partidos_jugados": 4,
+      "rating": 1442.3,
+      "rd": 187.5,
+      "vol": 0.06,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-11-14"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:8447": {
       "nombre": "Córdoba",
@@ -2716,13 +2716,13 @@
       "nombre": "Moreirense",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1326.81,
-      "rd": 181.27,
-      "vol": 0.059995,
-      "partidos_jugados": 5,
+      "rating": 1301.72,
+      "rd": 172.24,
+      "vol": 0.059994,
+      "partidos_jugados": 6,
       "partidos_bootstrap": 0,
-      "partidos_reales": 5,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 6,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:2994": {
       "nombre": "Braga",
@@ -3592,13 +3592,13 @@
       "nombre": "Málaga",
       "pais": "Spain",
       "liga": "La Liga",
-      "rating": 1227.44,
-      "rd": 151.63,
-      "vol": 0.059992,
-      "partidos_jugados": 9,
+      "rating": 1212.15,
+      "rd": 146.86,
+      "vol": 0.059991,
+      "partidos_jugados": 10,
       "partidos_bootstrap": 0,
-      "partidos_reales": 9,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 10,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:359": {
       "nombre": "Arsenal",
@@ -4324,13 +4324,13 @@
       "nombre": "Venezia",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1429.7,
-      "rd": 207.93,
-      "vol": 0.059998,
-      "partidos_jugados": 4,
+      "rating": 1495.39,
+      "rd": 186.86,
+      "vol": 0.059997,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-11-28"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:113": {
       "nombre": "Lecce",
@@ -4360,13 +4360,13 @@
       "nombre": "Sassuolo",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1336.12,
-      "rd": 202.77,
-      "vol": 0.059997,
-      "partidos_jugados": 4,
+      "rating": 1273.22,
+      "rd": 183.35,
+      "vol": 0.059996,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-11-30"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-08"
     },
     "espn:239": {
       "nombre": "Torino",
