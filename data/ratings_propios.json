@@ -1672,13 +1672,13 @@
       "nombre": "AZ Alkmaar",
       "pais": "Netherlands",
       "liga": "Eredivisie",
-      "rating": 1574.15,
-      "rd": 134.93,
-      "vol": 0.059994,
-      "partidos_jugados": 10,
+      "rating": 1583.65,
+      "rd": 132.68,
+      "vol": 0.059993,
+      "partidos_jugados": 11,
       "partidos_bootstrap": 0,
-      "partidos_reales": 10,
-      "ultima_actualizacion": "2026-12-06"
+      "partidos_reales": 11,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:2566": {
       "nombre": "Excelsior",
@@ -3388,13 +3388,13 @@
       "nombre": "Benfica",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1922.0,
-      "rd": 160.63,
-      "vol": 0.059993,
-      "partidos_jugados": 14,
+      "rating": 1936.75,
+      "rd": 155.3,
+      "vol": 0.059992,
+      "partidos_jugados": 15,
       "partidos_bootstrap": 0,
-      "partidos_reales": 14,
-      "ultima_actualizacion": "2026-12-06"
+      "partidos_reales": 15,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:11429": {
       "nombre": "Samsunspor",
@@ -3748,13 +3748,13 @@
       "nombre": "Sunderland",
       "pais": "England",
       "liga": "Premier League",
-      "rating": 1400.38,
-      "rd": 136.33,
-      "vol": 0.06,
-      "partidos_jugados": 12,
+      "rating": 1387.94,
+      "rd": 132.98,
+      "vol": 0.059999,
+      "partidos_jugados": 13,
       "partidos_bootstrap": 0,
-      "partidos_reales": 12,
-      "ultima_actualizacion": "2026-12-07"
+      "partidos_reales": 13,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:393": {
       "nombre": "Nottingham Forest",
@@ -4384,13 +4384,13 @@
       "nombre": "AC Milan",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1761.11,
-      "rd": 173.13,
-      "vol": 0.060001,
-      "partidos_jugados": 7,
+      "rating": 1779.91,
+      "rd": 165.78,
+      "vol": 0.06,
+      "partidos_jugados": 8,
       "partidos_bootstrap": 0,
-      "partidos_reales": 7,
-      "ultima_actualizacion": "2026-12-07"
+      "partidos_reales": 8,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:7868": {
       "nombre": "Angers",
@@ -4444,13 +4444,13 @@
       "nombre": "Stade Rennais",
       "pais": "France",
       "liga": "Ligue 1",
-      "rating": 1720.02,
-      "rd": 162.23,
-      "vol": 0.06,
-      "partidos_jugados": 8,
+      "rating": 1740.93,
+      "rd": 155.64,
+      "vol": 0.059999,
+      "partidos_jugados": 9,
       "partidos_bootstrap": 0,
-      "partidos_reales": 8,
-      "ultima_actualizacion": "2026-12-07"
+      "partidos_reales": 9,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:160": {
       "nombre": "Paris Saint-Germain",
@@ -4468,13 +4468,13 @@
       "nombre": "OFI Crete",
       "pais": "Greece",
       "liga": "Super League 1",
-      "rating": 1537.74,
-      "rd": 133.26,
-      "vol": 0.059994,
-      "partidos_jugados": 11,
+      "rating": 1527.07,
+      "rd": 130.42,
+      "vol": 0.059993,
+      "partidos_jugados": 12,
       "partidos_bootstrap": 0,
-      "partidos_reales": 11,
-      "ultima_actualizacion": "2026-12-07"
+      "partidos_reales": 12,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:20043": {
       "nombre": "Volos NFC",
@@ -5080,13 +5080,13 @@
       "nombre": "Dinamo Zagreb",
       "pais": null,
       "liga": "UEFA Europa League",
-      "rating": 1404.59,
-      "rd": 201.46,
-      "vol": 0.059999,
-      "partidos_jugados": 3,
+      "rating": 1374.46,
+      "rd": 188.31,
+      "vol": 0.059998,
+      "partidos_jugados": 4,
       "partidos_bootstrap": 0,
-      "partidos_reales": 3,
-      "ultima_actualizacion": "2026-11-27"
+      "partidos_reales": 4,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:11505": {
       "nombre": "Jagiellonia Bialystok",
@@ -5104,13 +5104,13 @@
       "nombre": "SK Sturm Graz",
       "pais": "Austria",
       "liga": "UEFA Europa League",
-      "rating": 1136.2,
-      "rd": 234.58,
-      "vol": 0.059999,
-      "partidos_jugados": 2,
+      "rating": 1112.96,
+      "rd": 221.28,
+      "vol": 0.059998,
+      "partidos_jugados": 3,
       "partidos_bootstrap": 0,
-      "partidos_reales": 2,
-      "ultima_actualizacion": "2026-11-27"
+      "partidos_reales": 3,
+      "ultima_actualizacion": "2026-12-11"
     },
     "espn:490": {
       "nombre": "Levski Sofia",
