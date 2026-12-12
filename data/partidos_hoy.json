@@ -32,8 +32,8 @@
       "home_id": "6832",
       "away_id": "2737",
       "kickoff_utc": "2026-12-11T19:30Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "3-3",
+      "acierto": false,
       "historial_snapshots": [],
       "alertas_enviadas": [],
       "diferencia_maxima_alcanzada": 0
@@ -69,8 +69,8 @@
       "home_id": "118",
       "away_id": "4057",
       "kickoff_utc": "2026-12-11T19:45Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "2-3",
+      "acierto": true,
       "historial_snapshots": [],
       "alertas_enviadas": [],
       "diferencia_maxima_alcanzada": 0

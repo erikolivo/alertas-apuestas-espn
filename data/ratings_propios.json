@@ -2584,13 +2584,13 @@
       "nombre": "Albacete",
       "pais": "Spain",
       "liga": "La Liga 2",
-      "rating": 1194.46,
-      "rd": 256.6,
-      "vol": 0.059999,
-      "partidos_jugados": 2,
+      "rating": 1317.52,
+      "rd": 245.73,
+      "vol": 0.06,
+      "partidos_jugados": 3,
       "partidos_bootstrap": 0,
-      "partidos_reales": 2,
-      "ultima_actualizacion": "2026-08-30"
+      "partidos_reales": 3,
+      "ultima_actualizacion": "2026-12-12"
     },
     "espn:2726": {
       "nombre": "ADO Den Haag",
@@ -3352,13 +3352,13 @@
       "nombre": "Almería",
       "pais": "Spain",
       "liga": "La Liga 2",
-      "rating": 1751.53,
-      "rd": 221.04,
-      "vol": 0.059997,
-      "partidos_jugados": 3,
+      "rating": 1665.02,
+      "rd": 214.01,
+      "vol": 0.059998,
+      "partidos_jugados": 4,
       "partidos_bootstrap": 0,
-      "partidos_reales": 3,
-      "ultima_actualizacion": "2026-10-25"
+      "partidos_reales": 4,
+      "ultima_actualizacion": "2026-12-12"
     },
     "espn:7320": {
       "nombre": "Eldense",
@@ -3880,13 +3880,13 @@
       "nombre": "Udinese",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1180.42,
-      "rd": 212.77,
-      "vol": 0.059997,
-      "partidos_jugados": 4,
+      "rating": 1144.0,
+      "rd": 196.74,
+      "vol": 0.059996,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-12-07"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-12"
     },
     "espn:2572": {
       "nombre": "Como",
@@ -4300,13 +4300,13 @@
       "nombre": "Frosinone",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1473.01,
-      "rd": 182.88,
-      "vol": 0.060003,
-      "partidos_jugados": 5,
+      "rating": 1501.34,
+      "rd": 172.97,
+      "vol": 0.060002,
+      "partidos_jugados": 6,
       "partidos_bootstrap": 0,
-      "partidos_reales": 5,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 6,
+      "ultima_actualizacion": "2026-12-12"
     },
     "espn:111": {
       "nombre": "Juventus",
