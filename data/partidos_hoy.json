@@ -37,8 +37,8 @@
       "home_id": "4057",
       "away_id": "112",
       "kickoff_utc": "2026-12-18T17:30Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "2-6",
+      "acierto": false,
       "historial_snapshots": [],
       "alertas_enviadas": [],
       "diferencia_maxima_alcanzada": 0
@@ -79,8 +79,8 @@
       "home_id": "113",
       "away_id": "110",
       "kickoff_utc": "2026-12-18T19:45Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "1-5",
+      "acierto": true,
       "historial_snapshots": [
         {
           "minuto": "9'",
@@ -1452,22 +1452,26 @@
         {
           "tipo": "ampliacion_marcador",
           "minuto": "19'",
-          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (74%)."
+          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (74%).",
+          "acierto": false
         },
         {
           "tipo": "ampliacion_marcador",
           "minuto": "34'",
-          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (72%)."
+          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (72%).",
+          "acierto": true
         },
         {
           "tipo": "partido_resuelto",
           "minuto": "44'",
-          "texto": "🏁 Seguimiento cerrado -- diferencia de 3+ goles."
+          "texto": "🏁 Seguimiento cerrado -- diferencia de 3+ goles.",
+          "acierto": null
         },
         {
           "tipo": "cuidado_rival_presiona",
           "minuto": "61'",
-          "texto": "⚠️ Cuidado -- el rival esta dominando (79%)."
+          "texto": "⚠️ Cuidado -- el rival esta dominando (79%).",
+          "acierto": false
         }
       ],
       "diferencia_maxima_alcanzada": 3
@@ -1508,8 +1512,8 @@
       "home_id": "132",
       "away_id": "137",
       "kickoff_utc": "2026-12-18T19:30Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "2-0",
+      "acierto": true,
       "historial_snapshots": [
         {
           "minuto": "25'",
@@ -2686,7 +2690,8 @@
         {
           "tipo": "ampliacion_marcador",
           "minuto": "45'+4'",
-          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (77%)."
+          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (77%).",
+          "acierto": null
         }
       ],
       "diferencia_maxima_alcanzada": 0
@@ -2727,8 +2732,8 @@
       "home_id": "6870",
       "away_id": "436",
       "kickoff_utc": "2026-12-18T17:00Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "0-0",
+      "acierto": false,
       "historial_snapshots": [],
       "alertas_enviadas": [],
       "diferencia_maxima_alcanzada": 0

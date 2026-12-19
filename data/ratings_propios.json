@@ -1888,13 +1888,13 @@
       "nombre": "Kasimpasa",
       "pais": "Turkey",
       "liga": "Super Lig",
-      "rating": 1418.71,
-      "rd": 225.02,
-      "vol": 0.06,
-      "partidos_jugados": 3,
+      "rating": 1414.14,
+      "rd": 196.16,
+      "vol": 0.059998,
+      "partidos_jugados": 4,
       "partidos_bootstrap": 0,
-      "partidos_reales": 3,
-      "ultima_actualizacion": "2026-11-28"
+      "partidos_reales": 4,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:997": {
       "nombre": "Trabzonspor",
@@ -1972,13 +1972,13 @@
       "nombre": "Fenerbahce",
       "pais": "Turkey",
       "liga": "Super Lig",
-      "rating": 1399.83,
-      "rd": 177.15,
-      "vol": 0.059994,
-      "partidos_jugados": 5,
+      "rating": 1402.61,
+      "rd": 163.89,
+      "vol": 0.059992,
+      "partidos_jugados": 6,
       "partidos_bootstrap": 0,
-      "partidos_reales": 5,
-      "ultima_actualizacion": "2026-12-06"
+      "partidos_reales": 6,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:3458": {
       "nombre": "Athletico-PR",
@@ -3856,13 +3856,13 @@
       "nombre": "Internazionale",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1785.42,
-      "rd": 154.51,
-      "vol": 0.059994,
-      "partidos_jugados": 10,
+      "rating": 1794.82,
+      "rd": 151.47,
+      "vol": 0.059993,
+      "partidos_jugados": 11,
       "partidos_bootstrap": 0,
-      "partidos_reales": 10,
-      "ultima_actualizacion": "2026-12-14"
+      "partidos_reales": 11,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:4007": {
       "nombre": "Monza",
@@ -4300,13 +4300,13 @@
       "nombre": "Frosinone",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1501.34,
-      "rd": 172.97,
-      "vol": 0.060002,
-      "partidos_jugados": 6,
+      "rating": 1474.01,
+      "rd": 164.56,
+      "vol": 0.060001,
+      "partidos_jugados": 7,
       "partidos_bootstrap": 0,
-      "partidos_reales": 6,
-      "ultima_actualizacion": "2026-12-12"
+      "partidos_reales": 7,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:111": {
       "nombre": "Juventus",
@@ -4336,13 +4336,13 @@
       "nombre": "Lecce",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1302.96,
-      "rd": 177.66,
-      "vol": 0.060002,
-      "partidos_jugados": 6,
+      "rating": 1291.17,
+      "rd": 172.89,
+      "vol": 0.060001,
+      "partidos_jugados": 7,
       "partidos_bootstrap": 0,
-      "partidos_reales": 6,
-      "ultima_actualizacion": "2026-12-13"
+      "partidos_reales": 7,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:105": {
       "nombre": "Atalanta",
@@ -4612,13 +4612,13 @@
       "nombre": "Lazio",
       "pais": "Italy",
       "liga": "Serie A",
-      "rating": 1777.2,
-      "rd": 236.86,
-      "vol": 0.059999,
-      "partidos_jugados": 2,
+      "rating": 1823.18,
+      "rd": 213.93,
+      "vol": 0.059998,
+      "partidos_jugados": 3,
       "partidos_bootstrap": 0,
-      "partidos_reales": 2,
-      "ultima_actualizacion": "2026-12-14"
+      "partidos_reales": 3,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:104": {
       "nombre": "AS Roma",
@@ -4648,13 +4648,13 @@
       "nombre": "Bayern Munich",
       "pais": "Germany",
       "liga": "Bundesliga",
-      "rating": 1554.52,
-      "rd": 117.72,
-      "vol": 0.06,
-      "partidos_jugados": 17,
+      "rating": 1584.48,
+      "rd": 113.14,
+      "vol": 0.059999,
+      "partidos_jugados": 18,
       "partidos_bootstrap": 0,
-      "partidos_reales": 17,
-      "ultima_actualizacion": "2026-12-14"
+      "partidos_reales": 18,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:134": {
       "nombre": "VfB Stuttgart",
@@ -4864,13 +4864,13 @@
       "nombre": "Werder Bremen",
       "pais": "Germany",
       "liga": "Bundesliga",
-      "rating": 1520.6,
-      "rd": 161.21,
-      "vol": 0.060002,
-      "partidos_jugados": 8,
+      "rating": 1466.78,
+      "rd": 148.21,
+      "vol": 0.060001,
+      "partidos_jugados": 9,
       "partidos_bootstrap": 0,
-      "partidos_reales": 8,
-      "ultima_actualizacion": "2026-12-14"
+      "partidos_reales": 9,
+      "ultima_actualizacion": "2026-12-19"
     },
     "espn:3841": {
       "nombre": "FC Augsburg",
