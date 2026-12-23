@@ -1156,13 +1156,13 @@
       "nombre": "Sporting CP",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1648.77,
-      "rd": 137.56,
-      "vol": 0.059995,
-      "partidos_jugados": 12,
+      "rating": 1661.95,
+      "rd": 134.05,
+      "vol": 0.059994,
+      "partidos_jugados": 13,
       "partidos_bootstrap": 0,
-      "partidos_reales": 12,
-      "ultima_actualizacion": "2026-12-09"
+      "partidos_reales": 13,
+      "ultima_actualizacion": "2026-12-23"
     },
     "espn:5309": {
       "nombre": "Vitória de Guimaraes",
@@ -1756,13 +1756,13 @@
       "nombre": "Académico de Viseu",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1658.95,
-      "rd": 190.97,
-      "vol": 0.059999,
-      "partidos_jugados": 5,
+      "rating": 1535.17,
+      "rd": 178.1,
+      "vol": 0.060002,
+      "partidos_jugados": 6,
       "partidos_bootstrap": 0,
-      "partidos_reales": 5,
-      "ultima_actualizacion": "2026-11-29"
+      "partidos_reales": 6,
+      "ultima_actualizacion": "2026-12-23"
     },
     "espn:3822": {
       "nombre": "Rio Ave",
@@ -2692,13 +2692,13 @@
       "nombre": "Estoril",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1295.72,
-      "rd": 185.19,
-      "vol": 0.060001,
-      "partidos_jugados": 7,
+      "rating": 1273.77,
+      "rd": 175.94,
+      "vol": 0.06,
+      "partidos_jugados": 8,
       "partidos_bootstrap": 0,
-      "partidos_reales": 7,
-      "ultima_actualizacion": "2026-12-13"
+      "partidos_reales": 8,
+      "ultima_actualizacion": "2026-12-23"
     },
     "espn:15784": {
       "nombre": "Arouca",
@@ -2728,13 +2728,13 @@
       "nombre": "Braga",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1399.44,
-      "rd": 183.39,
-      "vol": 0.059998,
-      "partidos_jugados": 5,
+      "rating": 1513.44,
+      "rd": 172.08,
+      "vol": 0.060001,
+      "partidos_jugados": 6,
       "partidos_bootstrap": 0,
-      "partidos_reales": 5,
-      "ultima_actualizacion": "2026-12-01"
+      "partidos_reales": 6,
+      "ultima_actualizacion": "2026-12-23"
     },
     "espn:3699": {
       "nombre": "Gil Vicente",

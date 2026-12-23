@@ -37,8 +37,8 @@
       "home_id": "2250",
       "away_id": "12216",
       "kickoff_utc": "2026-12-22T20:45Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "3-1",
+      "acierto": true,
       "historial_snapshots": [
         {
           "minuto": "6'",
@@ -1605,32 +1605,38 @@
         {
           "tipo": "ampliacion_marcador",
           "minuto": "16'",
-          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (98%)."
+          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (98%).",
+          "acierto": false
         },
         {
           "tipo": "alerta_1er_tiempo",
           "minuto": "27'",
-          "texto": "⏱️ Alerta de primer tiempo -- el favorito domina el 0-0 (73%)."
+          "texto": "⏱️ Alerta de primer tiempo -- el favorito domina el 0-0 (73%).",
+          "acierto": false
         },
         {
           "tipo": "cuidado_rival_presiona",
           "minuto": "32'",
-          "texto": "⚠️ Cuidado -- el rival esta dominando (73%)."
+          "texto": "⚠️ Cuidado -- el rival esta dominando (73%).",
+          "acierto": true
         },
         {
           "tipo": "posible_victoria_favorito",
           "minuto": "55'",
-          "texto": "🟢 Posible victoria del favorito -- domina claramente (88%)."
+          "texto": "🟢 Posible victoria del favorito -- domina claramente (88%).",
+          "acierto": true
         },
         {
           "tipo": "ampliacion_marcador",
           "minuto": "60'",
-          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (89%)."
+          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (89%).",
+          "acierto": false
         },
         {
           "tipo": "ampliacion_marcador",
           "minuto": "75'",
-          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (72%)."
+          "texto": "🔵 Posible ampliacion de marcador -- sigue dominando (72%).",
+          "acierto": true
         }
       ],
       "diferencia_maxima_alcanzada": 0
@@ -1671,8 +1677,8 @@
       "home_id": "2994",
       "away_id": "21607",
       "kickoff_utc": "2026-12-22T18:45Z",
-      "resultado_final": null,
-      "acierto": null,
+      "resultado_final": "3-2",
+      "acierto": false,
       "historial_snapshots": [],
       "alertas_enviadas": [],
       "diferencia_maxima_alcanzada": 0
