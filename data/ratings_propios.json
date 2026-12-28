@@ -4,13 +4,13 @@
       "nombre": "Santa Clara",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1449.05,
-      "rd": 216.63,
-      "vol": 0.060004,
-      "partidos_jugados": 4,
+      "rating": 1491.93,
+      "rd": 199.76,
+      "vol": 0.060003,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-12-13"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:3472": {
       "nombre": "C.D. Nacional",
@@ -1744,13 +1744,13 @@
       "nombre": "Estrela",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1190.74,
-      "rd": 235.6,
-      "vol": 0.059999,
-      "partidos_jugados": 3,
+      "rating": 1141.64,
+      "rd": 213.55,
+      "vol": 0.059998,
+      "partidos_jugados": 4,
       "partidos_bootstrap": 0,
-      "partidos_reales": 3,
-      "ultima_actualizacion": "2026-12-14"
+      "partidos_reales": 4,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:21607": {
       "nombre": "Académico de Viseu",
@@ -1804,13 +1804,13 @@
       "nombre": "Zulte-Waregem",
       "pais": "Belgium",
       "liga": "Jupiler Pro League",
-      "rating": 1275.83,
-      "rd": 184.2,
-      "vol": 0.059996,
-      "partidos_jugados": 6,
+      "rating": 1229.85,
+      "rd": 169.56,
+      "vol": 0.059995,
+      "partidos_jugados": 7,
       "partidos_bootstrap": 0,
-      "partidos_reales": 6,
-      "ultima_actualizacion": "2026-11-22"
+      "partidos_reales": 7,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:5786": {
       "nombre": "KV Kortrijk",
@@ -1864,13 +1864,13 @@
       "nombre": "Racing Genk",
       "pais": "Belgium",
       "liga": "Jupiler Pro League",
-      "rating": 1586.98,
-      "rd": 194.42,
-      "vol": 0.059996,
-      "partidos_jugados": 4,
+      "rating": 1460.14,
+      "rd": 185.42,
+      "vol": 0.06,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-11-22"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:606": {
       "nombre": "KVC Westerlo",
@@ -2824,13 +2824,13 @@
       "nombre": "KV Mechelen",
       "pais": "Belgium",
       "liga": "Jupiler Pro League",
-      "rating": 1426.08,
-      "rd": 182.9,
-      "vol": 0.059997,
-      "partidos_jugados": 6,
+      "rating": 1471.5,
+      "rd": 168.59,
+      "vol": 0.059996,
+      "partidos_jugados": 7,
       "partidos_bootstrap": 0,
-      "partidos_reales": 6,
-      "ultima_actualizacion": "2026-12-20"
+      "partidos_reales": 7,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:559": {
       "nombre": "Standard Liege",
@@ -2848,13 +2848,13 @@
       "nombre": "Lommel SK",
       "pais": "Belgium",
       "liga": "Jupiler Pro League",
-      "rating": 1221.89,
-      "rd": 262.42,
-      "vol": 0.059999,
-      "partidos_jugados": 2,
+      "rating": 1462.5,
+      "rd": 239.43,
+      "vol": 0.060003,
+      "partidos_jugados": 3,
       "partidos_bootstrap": 0,
-      "partidos_reales": 2,
-      "ultima_actualizacion": "2026-09-13"
+      "partidos_reales": 3,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:3616": {
       "nombre": "Royal Charleroi SC",
@@ -3604,25 +3604,25 @@
       "nombre": "Arsenal",
       "pais": "England",
       "liga": "Premier League",
-      "rating": 1817.36,
-      "rd": 116.87,
+      "rating": 1793.63,
+      "rd": 114.26,
       "vol": 0.059987,
-      "partidos_jugados": 17,
+      "partidos_jugados": 18,
       "partidos_bootstrap": 0,
-      "partidos_reales": 17,
-      "ultima_actualizacion": "2026-12-21"
+      "partidos_reales": 18,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:388": {
       "nombre": "Coventry City",
       "pais": "England",
       "liga": "Premier League",
-      "rating": 1377.04,
-      "rd": 136.95,
-      "vol": 0.060002,
-      "partidos_jugados": 9,
+      "rating": 1346.94,
+      "rd": 130.1,
+      "vol": 0.060001,
+      "partidos_jugados": 10,
       "partidos_bootstrap": 0,
-      "partidos_reales": 9,
-      "ultima_actualizacion": "2026-12-20"
+      "partidos_reales": 10,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:244": {
       "nombre": "Real Betis",
@@ -3724,13 +3724,13 @@
       "nombre": "Crystal Palace",
       "pais": "England",
       "liga": "Premier League",
-      "rating": 1513.44,
-      "rd": 118.34,
+      "rating": 1537.79,
+      "rd": 115.61,
       "vol": 0.059997,
-      "partidos_jugados": 14,
+      "partidos_jugados": 15,
       "partidos_bootstrap": 0,
-      "partidos_reales": 14,
-      "ultima_actualizacion": "2026-12-21"
+      "partidos_reales": 15,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:373": {
       "nombre": "Ipswich Town",
@@ -4576,13 +4576,13 @@
       "nombre": "Chelsea",
       "pais": "England",
       "liga": "Premier League",
-      "rating": 1502.61,
-      "rd": 151.26,
-      "vol": 0.059998,
-      "partidos_jugados": 8,
+      "rating": 1538.69,
+      "rd": 141.77,
+      "vol": 0.059997,
+      "partidos_jugados": 9,
       "partidos_bootstrap": 0,
-      "partidos_reales": 8,
-      "ultima_actualizacion": "2026-12-13"
+      "partidos_reales": 9,
+      "ultima_actualizacion": "2026-12-28"
     },
     "espn:97": {
       "nombre": "Osasuna",
