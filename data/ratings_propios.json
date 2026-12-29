@@ -16,13 +16,13 @@
       "nombre": "C.D. Nacional",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1493.26,
-      "rd": 201.14,
-      "vol": 0.059997,
-      "partidos_jugados": 4,
+      "rating": 1468.81,
+      "rd": 190.2,
+      "vol": 0.059996,
+      "partidos_jugados": 5,
       "partidos_bootstrap": 0,
-      "partidos_reales": 4,
-      "ultima_actualizacion": "2026-12-21"
+      "partidos_reales": 5,
+      "ultima_actualizacion": "2026-12-29"
     },
     "espn:235": {
       "nombre": "Banfield",
@@ -1780,13 +1780,13 @@
       "nombre": "FC Porto",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1861.62,
-      "rd": 164.5,
-      "vol": 0.059993,
-      "partidos_jugados": 9,
+      "rating": 1879.15,
+      "rd": 158.71,
+      "vol": 0.059992,
+      "partidos_jugados": 10,
       "partidos_bootstrap": 0,
-      "partidos_reales": 9,
-      "ultima_actualizacion": "2026-12-22"
+      "partidos_reales": 10,
+      "ultima_actualizacion": "2026-12-29"
     },
     "espn:5807": {
       "nombre": "Union St.-Gilloise",
@@ -2728,13 +2728,13 @@
       "nombre": "Braga",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1513.44,
-      "rd": 172.08,
-      "vol": 0.060001,
-      "partidos_jugados": 6,
+      "rating": 1544.41,
+      "rd": 162.76,
+      "vol": 0.06,
+      "partidos_jugados": 7,
       "partidos_bootstrap": 0,
-      "partidos_reales": 6,
-      "ultima_actualizacion": "2026-12-23"
+      "partidos_reales": 7,
+      "ultima_actualizacion": "2026-12-29"
     },
     "espn:3699": {
       "nombre": "Gil Vicente",
@@ -2764,13 +2764,13 @@
       "nombre": "Maritimo",
       "pais": "Portugal",
       "liga": "Primeira Liga",
-      "rating": 1278.46,
-      "rd": 225.76,
-      "vol": 0.059997,
-      "partidos_jugados": 3,
+      "rating": 1229.56,
+      "rd": 203.49,
+      "vol": 0.059996,
+      "partidos_jugados": 4,
       "partidos_bootstrap": 0,
-      "partidos_reales": 3,
-      "ultima_actualizacion": "2026-12-05"
+      "partidos_reales": 4,
+      "ultima_actualizacion": "2026-12-29"
     },
     "espn:13450": {
       "nombre": "Waasland-Beveren",
